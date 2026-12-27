@@ -1,4 +1,4 @@
-# SwiftUI Polish
+# SwiftUI Reshoot
 
 An agent skill that runs a SwiftUI screen in the iOS simulator, critiques its design against Apple's guidelines, fixes the code and shows a before and after.
 

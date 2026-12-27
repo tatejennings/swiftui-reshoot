@@ -1,4 +1,4 @@
-# SwiftUI Polish
+# SwiftUI Reshoot
 
 An agent skill (open Agent Skills format, packaged as a Claude Code plugin) that runs a SwiftUI screen in the iOS simulator, critiques its design against Apple's HIG and accessibility rules, fixes the code, and produces a before/after image.
 
@@ -21,7 +21,7 @@ An agent skill (open Agent Skills format, packaged as a Claude Code plugin) that
 ## Layout
 
 ```
-swiftui-polish/
+swiftui-reshoot/
   README.md
   LICENSE                          MIT
   CLAUDE.md
@@ -29,7 +29,7 @@ swiftui-polish/
   .claude-plugin/
     plugin.json
     marketplace.json
-  skills/swiftui-polish/
+  skills/swiftui-reshoot/
     SKILL.md                       the loop, when to use it, stop rules
     rubric.md                      critique rubric with HIG and WCAG links
     references/
@@ -52,7 +52,7 @@ Target one simulator by UDID. `booted` is ambiguous when more than one is runnin
 
 ```
 # build for a simulator
-xcodebuild -scheme <Scheme> -destination 'platform=iOS Simulator,id=<UDID>' -derivedDataPath .swiftui-polish/build build
+xcodebuild -scheme <Scheme> -destination 'platform=iOS Simulator,id=<UDID>' -derivedDataPath .swiftui-reshoot/build build
 
 # simulator control
 xcrun simctl boot <UDID>
@@ -70,10 +70,10 @@ Check `xcrun simctl help <subcommand>` on the installed Xcode before relying on 
 
 ## Working files the skill writes in a user's project
 
-- `.swiftui-polish/screens.json`: how to reach each screen (`launchArgs`, `deeplink` or `manual`).
-- `.swiftui-polish/config.json`: matrix size, never-touch list, max rounds (default 3), opinions on or off.
-- `.swiftui-polish/runs/<timestamp>/`: `round-N/*.png`, `report.md`, `changes.patch`, `before-after.png`.
-- `.swiftui-polish/.gitignore`: ignores `build/` and `runs/`, because screenshots can show real user data.
+- `.swiftui-reshoot/screens.json`: how to reach each screen (`launchArgs`, `deeplink` or `manual`).
+- `.swiftui-reshoot/config.json`: matrix size, never-touch list, max rounds (default 3), opinions on or off.
+- `.swiftui-reshoot/runs/<timestamp>/`: `round-N/*.png`, `report.md`, `changes.patch`, `before-after.png`.
+- `.swiftui-reshoot/.gitignore`: ignores `build/` and `runs/`, because screenshots can show real user data.
 
 ## Safety in users' projects
 

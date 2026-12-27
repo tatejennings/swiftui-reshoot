@@ -1,9 +1,9 @@
 # Public README outline
 
-1. **Top:** name, tagline "Polish for SwiftUI, checked in the simulator.", one GIF of a sloppy screen turning native in about 20 seconds.
+1. **Top:** name, tagline "Shoot the screen, fix the code, reshoot.", one GIF of a sloppy screen turning native in about 20 seconds.
 2. **Install:** the shortest working install for each agent.
-   - Claude Code: `/plugin marketplace add tatejennings/swiftui-polish` then `/plugin install swiftui-polish@swiftui-polish`
-   - Other agents: `npx skills add tatejennings/swiftui-polish --skill swiftui-polish`
+   - Claude Code: `/plugin marketplace add tatejennings/swiftui-reshoot` then `/plugin install swiftui-reshoot@swiftui-reshoot`
+   - Other agents: `npx skills add tatejennings/swiftui-reshoot --skill swiftui-reshoot`
 3. **Use:** "Open your app in the simulator and say: check this screen."
 4. **Before/after:** three pairs from SloppyHabits: light, dark, largest text size.
 5. **What it checks:** 6 to 8 bullets linking to rubric.md.

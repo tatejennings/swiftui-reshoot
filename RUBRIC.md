@@ -1,4 +1,4 @@
-# Critique rubric (seed for skills/swiftui-polish/rubric.md)
+# Critique rubric (seed for skills/swiftui-reshoot/rubric.md)
 
 Every finding has a severity and a tag.
 

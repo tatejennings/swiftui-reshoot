@@ -10,8 +10,8 @@ xcuserdata/
 *.xcresult
 
 # Skill working files (screenshots can show real user data)
-.swiftui-polish/build/
-.swiftui-polish/runs/
+.swiftui-reshoot/build/
+.swiftui-reshoot/runs/
 
 # Secrets and signing
 .env*
