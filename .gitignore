@@ -1,0 +1,4 @@
+.DS_Store
+DerivedData/
+.swiftui-polish/build/
+.swiftui-polish/runs/
