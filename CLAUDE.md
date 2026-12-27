@@ -4,7 +4,7 @@ An agent skill (open Agent Skills format, packaged as a Claude Code plugin) that
 
 ## Ground rules
 
-- This repo is public. Never commit secrets, personal details, email addresses, absolute home-folder paths, signing team IDs, or code, screenshots or names from any other project.
+- This repo is public. Never add secrets, company names, local paths, signing team IDs, code or screenshots from any other project, or personal details other than the author's name and GitHub username. Use example.com and made-up names in samples.
 - Commits use the GitHub noreply address set in this repo's git config. Check it before every push.
 - Don't publish the plugin, submit directory listings or post anywhere until the maintainer says so in the session.
 - Ask before installing anything with Homebrew, npm or pip. Xcode's tools (`xcodebuild`, `xcrun simctl`, `swift`) are fine.

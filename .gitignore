@@ -1,4 +1,32 @@
+# macOS
 .DS_Store
+
+# Xcode and Swift
 DerivedData/
+build/
+.build/
+xcuserdata/
+*.xcuserstate
+*.xcresult
+
+# Skill working files (screenshots can show real user data)
 .swiftui-polish/build/
 .swiftui-polish/runs/
+
+# Secrets and signing
+.env*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+GoogleService-Info.plist
+
+# Editor and local agent settings
+.idea/
+.vscode/
+*.swp
+.claude/settings.local.json
