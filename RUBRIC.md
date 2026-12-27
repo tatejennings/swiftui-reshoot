@@ -16,7 +16,7 @@ Each round applies every Fix finding, plus Improve findings that are small and s
 | Area | Rule checks | Opinion checks | How it's seen |
 | --- | --- | --- | --- |
 | Type | Text scales with Dynamic Type; nothing clipped at the largest accessibility size | One clear title per screen; weight for hierarchy instead of size jumps | lint + text-size shots |
-| Color | Text readable in light and dark; contrast at least 4.5:1 up to 17 pt, 3:1 for 18 pt and up or bold | Accent used sparingly; no gradient on every card; semantic colors before raw values | light/dark shots + code |
+| Color | Text readable in light and dark; contrast at least 4.5:1 up to 17 pt, 3:1 for 18 pt and up, or bold from 14 pt | Accent used sparingly; no gradient on every card; semantic colors before raw values | light/dark shots + code |
 | Layout | Content inside safe areas; no overlap; no essential text cut off | One spacing scale; aligned edges; standard margins | shots + accessibility frames if XcodeBuildMCP |
 | Touch | Controls at least 28 x 28 pt (Apple's minimum); icon-only buttons have accessibility labels | Controls at 44 x 44 pt (Apple's default size); standard controls before custom ones | frames or code + lint |
 | Navigation | Titles, toolbars and tab bars where the HIG puts them | Sheets vs pushes chosen like system apps | shots + code |
